@@ -3,9 +3,9 @@ name = "android-chrome-cdp-bridge"
 version = "0.1.0"
 description = "CDP bridge/forwarder for Android Chrome (not agent-browser). mDNS ADB discovery + keep-alive forward to a local CDP endpoint."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "websockets>=16.1.1",
+    "websockets>=17.4",
     "zeroconf>=0.150.0",
 ]
 
@@ -14,7 +14,7 @@ android-chrome-cdp = "main:main"
 attach-cdp = "attach:main"
 
 [project.optional-dependencies]
-test = ["pytest>=7.0"]
+test = ["pytest>=9.0.3"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

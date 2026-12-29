@@ -18,7 +18,7 @@ test = [
 
 [package.metadata]
 requires-dist = [
-    { name = "pytest", marker = "extra == 'test'", specifier = ">=7.0" },
+    { name = "pytest", marker = "extra == 'test'", specifier = ">=9.0.3" },
     { name = "websockets", specifier = ">=17.4" },
     { name = "zeroconf", specifier = ">=0.150.0" },
 ]
